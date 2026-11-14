@@ -1,11 +1,51 @@
 # Rush36
 
-Find the numbers 36 through 1 in 35 seconds.
+**[Fiche officielle](https://rea.com.co/fr/applications/rush36/) · [Official product page](https://rea.com.co/en/applications/rush36/)**
 
-Trouvez les nombres de 36 à 1 en 35 secondes.
+<p align="center"><a href="https://rea.com.co/fr/applications/rush36/"><img src="https://rea.com.co/images/applications/rush36/icon.png" width="156" alt="Rush36"></a></p>
 
-**[Official product page · Fiche officielle](https://rea.com.co/fr/applications/rush36/)**
+## En français
 
-This repository presents the product. See the official page for availability and downloads.
+Trouvez les nombres du 36 au 1 dans une grille mélangée en 35 secondes. Jouez en mode normal ou difficile et essayez d’améliorer votre meilleur résultat.
 
-Ce dépôt présente le produit. La fiche officielle indique les versions et les téléchargements disponibles.
+### Fonctionnalités
+
+- Défi de rapidité en 35 secondes
+- Deux modes de jeu
+- Vos meilleurs résultats restent sur votre appareil
+
+### Disponibilité
+
+Disponible sur iPhone via l’App Store.
+
+- [Choisir le Store sur la fiche officielle](https://rea.com.co/fr/applications/rush36/)
+
+### Images
+
+<a href="https://rea.com.co/fr/applications/rush36/"><img src="https://rea.com.co/images/applications/rush36/home.webp" width="720" alt="Rush36 : aperçu 1"></a>
+
+<a href="https://rea.com.co/fr/applications/rush36/"><img src="https://rea.com.co/images/applications/rush36/game.webp" width="720" alt="Rush36 : aperçu 2"></a>
+
+<a href="https://rea.com.co/fr/applications/rush36/"><img src="https://rea.com.co/images/applications/rush36/result.webp" width="720" alt="Rush36 : aperçu 3"></a>
+
+## In English
+
+Find the numbers from 36 down to 1 in a shuffled grid in 35 seconds. Play normal or hard mode and improve your personal best.
+
+### Highlights
+
+- 35-second speed challenge
+- Two game modes
+- Your best results stay on your device
+
+### Availability
+
+Available for iPhone via the App Store.
+
+- [Choose the Store on the official product page](https://rea.com.co/en/applications/rush36/)
+
+## REA Studio
+
+- [Site officiel · Official website](https://rea.com.co/)
+- [Jeux REA Studio](https://rea.com.co/fr/games/)
+- [Assistance · Support](https://rea.com.co/fr/contact/)
