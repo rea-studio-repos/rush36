@@ -16,7 +16,7 @@ Trouvez les nombres du 36 au 1 dans une grille mélangée en 35 secondes. Jouez 
 
 ### Disponibilité
 
-Disponible sur iPhone via l’App Store.
+[Disponible sur l’App Store (iPhone)](https://apps.apple.com/co/app/rush36/id6815019970).
 
 - [Choisir le Store sur la fiche officielle](https://rea.com.co/fr/applications/rush36/)
 
@@ -40,7 +40,7 @@ Find the numbers from 36 down to 1 in a shuffled grid in 35 seconds. Play normal
 
 ### Availability
 
-Available for iPhone via the App Store.
+[Available on the App Store (iPhone)](https://apps.apple.com/co/app/rush36/id6815019970).
 
 - [Choose the Store on the official product page](https://rea.com.co/en/applications/rush36/)
 
